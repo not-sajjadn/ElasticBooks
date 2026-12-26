@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".dockerignore" />
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Project Path="ElasticBooks.API/ElasticBooks.API.csproj" />
+  <Project Path="ElasticBooks.Application.Tests/ElasticBooks.Application.Tests.csproj" />
+  <Project Path="ElasticBooks.Application/ElasticBooks.Application.csproj" />
+  <Project Path="ElasticBooks.Domain.Tests/ElasticBooks.Domain.Tests.csproj" />
+  <Project Path="ElasticBooks.Domain/ElasticBooks.Domain.csproj" />
+  <Project Path="ElasticBooks.Infrastructure/ElasticBooks.Infrastructure.csproj" />
+  <Project Path="ElasticBooks.Worker/ElasticBooks.Worker.csproj" />
+</Solution>
